@@ -1,0 +1,46 @@
+<template>
+    <h1 style="text-align: center; color:deeppink">Click On any Button to see Changes</h1>
+    <!-- Create a Lightning Web Component with two buttons. 
+    "Button1" and "Button2" on the click on button 1 it should display the text "Button 1 Clicked" 
+    and on the click of button 2 it should display the text "Button 2 is clicked"
+    By default it should display the text "Click on any button to see the changes into the UI -->
+    <lightning-button label="Button 1" title="Buuton 1" class="slds-float_right" onclick={buttonOne}></lightning-button>
+    <br /> <br/>
+    <lightning-button label="Button 2" title="Button 2" class="slds-float_right" onclick={buttonTwo}> </lightning-button>
+    <hr />
+    <h1 style="color: darkgreen; text-align:center">{text}</h1>
+
+    
+<!-- 
+    Create a lightning web component that will display the input to collect below information
+    Text 
+    Email 
+    Phone 
+    Piclist (You can create picklist by using lwc:combobox)
+    Address -->
+    <h1>Creation of lightning Inputs...!!!</h1>
+    <lightning-input type="text" variant="standard" name="FistName" label="First Name" placeholder="Enter your name" ></lightning-input>
+    <lightning-input type="text" variant="standard" name="name" label="Last Name" placeholder="Enter your Last Name"></lightning-input>
+    <lightning-input type="Email" variant="standard" name="name" label="Email" placeholder="Enter your Email"></lightning-input>
+    <lightning-input type="number" variant="standard" name="name" label="Phone" placeholder="Enter your Phone"></lightning-input>
+    <lightning-input-address
+        address-label="Address"
+        street-label="Street"
+        city-label="City"
+        country-label="Country"
+        province-label="Province"
+        postal-code-label="Postal Code"
+        street=" "
+        city=" "
+        country=""
+        province=""
+        postal-code=""
+        required
+        field-level-help="Help Text for inputAddress field" ></lightning-input-address>
+        <lightning-combobox
+            name="progress"
+            label="Status"
+            value={value}
+            placeholder="Select Progress"
+            options={options}></lightning-combobox>
+</template>

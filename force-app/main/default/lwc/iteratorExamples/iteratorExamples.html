@@ -1,0 +1,22 @@
+<template>
+    <!-- Example of For-Each -->
+    <h1>Iterator Examples</h1>
+    <h1>Below is an example of for each </h1>
+    <template for:each={user} for:item="users">
+            <ul key={user.Id} class="slds-m-left_x-large">
+                <li>{users.name}</li>
+                <li>{users.email}</li>
+            </ul>
+        
+    </template>
+    <lightning-button title="Add Users" label="Add Users" onclick={addUsers}></lightning-button>
+
+    <!-- Example of iterator -->
+     <h1>Below is an example of iterator</h1>
+     <template iterator:it={user}>
+        <ul key={it.id}>
+            <li>User Name:{it.value.name}</li>
+            <li>User Email:{it.value.email}</li>
+        </ul>
+     </template>
+</template>

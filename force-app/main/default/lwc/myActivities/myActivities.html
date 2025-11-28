@@ -1,0 +1,18 @@
+ <template>
+    <!-- There are two buttons named show TomImage and show JerryImage and we have to built such
+    functionality when user click on the respective button show the repective image and about character   -->
+    <h1 style="color: cadetblue;">Click on any of the button</h1>
+    <lightning-button variant="brand" label="Show Tom Image" title="Show Tom Image" onclick={tomImage}></lightning-button>
+    <lightning-button variant="brand" label="Show Jerry Image" title="Show Jerry Image" onclick={jerryImage}></lightning-button>
+    <div if:true={tom} >
+        <h1 class="slds-text-heading_large">Tom, whose full name is Thomas Cat, is one of the central characters in the classic animated series Tom and Jerry, created by William Hanna and Joseph Barbera in 1940. <br/> He is a gray-and-white domestic cat who usually lives in a household with human owners. <br/>Tom is best known for his endless attempts to catch Jerry, the clever little mouse, which often lead to humorous and exaggerated chase sequences.<br/> While he is clever and determined, his overconfidence and bad luck usually cause his plans to fail, leaving him as the comic victim of his own schemes.<br/> Despite being portrayed as the antagonist most of the time, Tom occasionally shows a softer, more caring side toward Jerry, highlighting his complex personality. <br/>Over the decades, Tom has become an iconic figure in animation, symbolizing slapstick comedy, timeless rivalry, and lighthearted fun.</h1>
+        <img style="height: 500px; width: 500px" src="https://www.tomandjerrychaseasia.com/m/zt/20200522142810/img/characters/pic/tom_be2af94.png" alt="Tom Image" />
+    </div>
+    <div if:true={jerry}>
+        <h1 class="slds-text-heading_large">Jerry is a clever little brown mouse from the cartoon Tom and Jerry.<br/>
+            He is small in size but always outsmarts Tom, the cat, with his quick thinking and mischievous tricks.<br/>
+            Despite being playful and sometimes naughty, Jerry is also kind-hearted and often helps others in trouble.<br/>
+            His wit, bravery, and ability to escape tricky situations make him one of the most loved cartoon characters worldwide.</h1>
+        <img style="height: 500px; width: 500px" src="https://i.pinimg.com/736x/52/bf/17/52bf1701d96156d5222c03592b65c06a.jpg" alt="Jerry Image" />
+    </div>
+</template>

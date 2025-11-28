@@ -1,0 +1,27 @@
+<template>
+
+<!-- Do the if and else case rendering (By using if else)-->
+    <template if:true={showTom}>
+        <h1>Tom Image</h1>
+        <img style="height: 500px; width: 500px" src="https://cdn.pixabay.com/photo/2020/05/11/15/38/tom-5158824_1280.png" alt="Tom image"/>
+    </template>
+    <template if:false={showTom}>
+        <h1>Jerry Image</h1>
+        <img style="height: 500px; width: 500px;" src="https://i.pinimg.com/736x/18/8d/45/188d45655214aaf4d79d771d4ee55d38.jpg" alt="Jeeey" />
+
+    </template>
+
+    <!-- This is an if else if and else statement in lwc (if else if)-->
+    <template lwc:if={showTom} >
+        <h1 >I am Tom</h1>
+        <img style="height: 500px; width: 500px" src="https://cdn.pixabay.com/photo/2020/05/11/15/38/tom-5158824_1280.png" alt="Tom image"/>
+    </template>
+    <template lwc:elseif={showJerry} >
+        <h1>I am Jerry</h1> 
+        <img style="height: 500px; width: 500px;" src="https://i.pinimg.com/736x/18/8d/45/188d45655214aaf4d79d771d4ee55d38.jpg" alt="Jeeey" />
+    </template>
+    <template lwc:else>
+        <h1>Show Dog</h1>
+        <img style="height: 500px; width: 500px" src="https://www.nicepng.com/png/detail/62-628243_tom-and-jerrys-spike-spike-tom-y-jerry.png" alt="Spike from Tom and Jerry">
+    </template>
+</template>

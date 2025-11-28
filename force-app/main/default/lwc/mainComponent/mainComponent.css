@@ -1,0 +1,14 @@
+.heading{
+    color: brown;
+    word-spacing: 1.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 20px;
+}
+
+.info{
+    color: aqua;
+    word-spacing: 1.5px;
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bold;
+}

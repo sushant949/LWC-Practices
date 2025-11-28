@@ -1,0 +1,24 @@
+<template>
+<!--Create a Lightning Web Component with the below inputs
+    Task Title
+    Task Priority (Picklist field with Low, Medium & High Priority)
+    Create a Custom Button Add to List
+    TO DO LIST
+    When user clicks on "Add To List" the task should be added to the list and all the task should be displayed on the same component -->
+    <h1 style="color: darkmagenta; text-align:center">To Do App Component</h1>
+    <lightning-input type="text" variant="standard" name="TaskTitle" label="Task Title" placeholder="Enter what tasks do you have today.... " onchange={handleTitleChange}></lightning-input>
+    <lightning-combobox
+        name="Priority"
+        label="Priority"
+        value={priorityValue}
+        placeholder="Select Priority"
+        options={options}
+        onchange={handlePriorityChange} ></lightning-combobox>
+    
+    <lightning-button variant="base" label="Add Task" title="Add Task" onclick={handleClick}></lightning-button>
+    <ul>
+        <template for:each={tasks} for:item="task" for:index="index">
+            <li key={task.index}>{task.TaskTitle} - {task.Priority}</li>
+        </template>
+    </ul>
+</template>

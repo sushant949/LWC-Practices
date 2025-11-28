@@ -1,0 +1,25 @@
+<template>
+    <h1>Below are the Example How we can take Inputs</h1>
+    <!-- We can take inputs from lwc:input which is a part of salesforce shortcut key...Also if we want a currency then give type= Number and formatter = currency-->
+     <lightning-input type="text" variant="standard" name="FirstName" label="Fist Name" placeholder="Enter your First Name" onchange={handleChange}></lightning-input>
+     <lightning-input type="text" variant="standard" name="LastName" label="Last Name" placeholder="Enter your Last Name" onchange={handleChange}></lightning-input>
+     <lightning-input type="email" variant="standard" name="Email" label="Email" placeholder="Enter your Email" onchange={handleChange}></lightning-input>
+     <lightning-input type="number" variant="standard" name="Phone" label="Phone Number" placeholder="Enter your Phone Number" onchange={handleChange}></lightning-input>
+     <!-- Taking currency input -->
+     <lightning-input type="number" formatter="currency" variant="standard" name="Salary__c" label="Salary" placeholder="Enter your Salary" onchange={handleChange}></lightning-input>
+     <lightning-input type="number" formatter="currency" variant="standard" name="expt__c" label="Expenditure" placeholder="Enter your Expenditure here" onchange={handleChange}></lightning-input>
+     <lightning-input type="date" variant="standard" name="name" label="DueDate" placeholder="Enter Due Date" onchange={handleChange}></lightning-input>
+     <lightning-input type="date" variant="standard" name="name" label="CompletedDate" placeholder="Enter when you complete it..." onchange={handleChange}></lightning-input>
+     <lightning-input type="checkbox" checked="false" variant="standard" name="check" label="Completed?" onchange={handleChange}></lightning-input>
+     <lightning-button variant="base"  label="Create Contact" title="titleName" onclick={handleClick}></lightning-button>
+     <lightning-input-name
+        label="Default Input Name Field"
+        first-name=""
+        middle-name=""
+        last-name=""
+        informal-name=""
+        suffix=""
+        salutation=""
+        options={salutationOptions} ></lightning-input-name>
+
+</template>
